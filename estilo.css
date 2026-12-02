@@ -1,0 +1,486 @@
+*
+{
+    box-sizing:border-box
+}
+html
+{
+    scroll-behavior:smooth
+}
+body
+{
+    margin:0;
+    background:#10152f;
+    color:#f8f7ff;
+    font-family:Inter,Arial,sans-serif
+}
+.topbar
+{
+    height:72px;
+    position:fixed;
+    z-index:20;
+    top:0;
+    left:0;
+    right:0;
+    display:flex;
+    align-items:center;
+    gap:42px;
+    padding:0 4.5%;
+    background:linear-gradient(180deg,rgba(10,14,42,.94),rgba(10,14,42,.78));
+    backdrop-filter:blur(8px)
+}
+.brand
+{
+    font-size:27px;
+    font-weight:900;
+    letter-spacing:-1.5px;
+    color:#ffffff;
+    text-decoration:none;
+    white-space:nowrap
+}
+.brand span
+{
+    color:#ffca3a
+}
+.topbar nav
+{
+    display:flex;
+    gap:24px;
+    align-items:center;
+    flex:1
+}
+.topbar nav a
+{
+    color:#e8eaff;
+    text-decoration:none;
+    font-size:13px;
+    font-weight:600
+}
+.topbar nav a:hover,.topbar nav .active
+{
+    color:#ffffff
+}
+.right
+{
+    display:flex;
+    align-items:center;
+    gap:22px
+}
+.search
+{
+    border:1px solid #aab2e8;
+    padding:5px 9px;
+    display:flex;
+    gap:8px;
+    align-items:center;
+    font-size:22px
+}
+.search input
+{
+    background:transparent;
+    border:0;
+    outline:0;
+    color:white;
+    width:130px;
+    font-size:12px
+}
+.bell
+{
+    font-size:22px
+}
+.profile
+{
+    background:none;
+    border:0;
+    color:white;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    cursor:pointer
+}
+.profile img
+{
+    width:30px;
+    height:30px;
+    border-radius:4px;
+    object-fit:cover
+}
+.hero
+{
+    height:670px;
+    min-height:580px;
+    position:relative;
+    background-image:var(--hero);
+    background-size:cover;
+    background-position:center 35%;
+    display:flex;
+    align-items:center
+}
+.shade
+{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(90deg,#10152f 0%,rgba(16,21,47,.83) 25%,rgba(16,21,47,.2) 68%),linear-gradient(0deg,#10152f 0%,transparent 45%,rgba(0,0,0,.3))
+}
+.hero-content
+{
+    position:relative;
+    z-index:1;
+    padding:85px 5% 0;
+    max-width:650px
+}
+.eyebrow
+{
+    color:#ffca3a;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:3px
+}
+.hero h1
+{
+    font-size:clamp(48px,7vw,88px);
+    line-height:.95;
+    margin:16px 0 20px;
+    font-weight:900;
+    letter-spacing:-4px;
+    text-shadow:0 3px 15px #000
+}
+.meta
+{
+    display:flex;
+    align-items:center;
+    gap:13px;
+    flex-wrap:wrap;
+    color:#e8eaff;
+    font-size:13px
+}
+.match
+{
+    color:#65e6bd
+}
+.age
+{
+    border:1px solid #aab2e8;
+    padding:2px 6px
+}
+.tag
+{
+    border:1px solid #8b94c5;
+    padding:3px 7px
+}
+.synopsis
+{
+    font-size:15px;
+    line-height:1.65;
+    color:#eee;
+    max-width:530px;
+    text-shadow:0 1px 3px #000
+}
+.actions
+{
+    display:flex;
+    gap:12px;
+    margin-top:24px
+}
+.btn
+{
+    padding:12px 22px;
+    border-radius:4px;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:800
+}
+.light
+{
+    background:#ffffff;
+    color:#10152f
+}
+.translucent
+{
+    background:rgba(109,109,110,.72);
+    color:#ffffff
+}
+.btn:hover
+{
+    filter:brightness(.85)
+}
+.hero-bottom
+{
+    position:absolute;
+    bottom:35px;
+    right:5%;
+    font-size:13px;
+    color:#e8eaff
+}
+.catalog
+{
+    padding:20px 4.5% 22px;
+    scroll-margin-top:80px
+}
+.section-title
+{
+    display:flex;
+    align-items:baseline;
+    gap:14px;
+    margin-bottom:14px
+}
+.section-title h2
+{
+    font-size:21px;
+    margin:0
+}
+.section-title span
+{
+    font-size:11px;
+    color:#a4acd3
+}
+.cards
+{
+    display:grid;
+    grid-template-columns:repeat(5,minmax(0,1fr));
+    gap:14px
+}
+.movie-card
+{
+    position:relative;
+    overflow:hidden;
+    border-radius:5px;
+    background:#20284b;
+    transition:transform .22s,box-shadow .22s;
+    cursor:pointer
+}
+.movie-card:hover
+{
+    transform:scale(1.045);
+    z-index:2;
+    box-shadow:0 10px 28px #000
+}
+.movie-card img
+{
+    width:100%;
+    aspect-ratio:16/9;
+    object-fit:cover;
+    display:block
+}
+.card-info
+{
+    padding:10px 11px 12px
+}
+.card-info h3
+{
+    font-size:13px;
+    margin:0 0 6px
+}
+.card-info p
+{
+    font-size:10px;
+    color:#aab2e8;
+    margin:0
+}
+.card-info a
+{
+    color:inherit;
+    text-decoration:none
+}
+.empty
+{
+    color:#a4acd3;
+    font-size:13px
+}
+footer
+{
+    padding:45px 5%;
+    margin-top:40px;
+    background:#090909;
+    color:#a4acd3;
+    font-size:12px
+}
+footer .brand
+{
+    font-size:20px
+}
+footer p
+{
+    margin:14px 0
+}
+.profile-pop
+{
+    display:none;
+    position:fixed;
+    right:4%;
+    top:62px;
+    z-index:30;
+    background:#222;
+    padding:15px;
+    min-width:170px;
+    box-shadow:0 8px 24px #000
+}
+.profile-pop.show
+{
+    display:grid;
+    gap:12px
+}
+.profile-pop img
+{
+    width:36px;
+    border-radius:4px
+}
+.profile-pop a
+{
+    color:white;
+    text-decoration:none;
+    font-size:12px
+}
+@media(max-width:850px)
+{
+    .topbar
+    {
+        gap:18px;
+        padding:0 3%;
+        height:64px
+    }
+    .topbar nav
+    {
+        gap:12px
+    }
+    .topbar nav a
+    {
+        font-size:11px
+    }
+    .search input
+    {
+        width:75px
+    }
+    .hero
+    {
+        height:610px
+    }
+    .cards
+    {
+        grid-template-columns:repeat(3,minmax(0,1fr))
+    }
+}
+@media(max-width:560px)
+{
+    .topbar
+    {
+        gap:12px
+    }
+    .brand
+    {
+        font-size:21px
+    }
+    .topbar nav
+    {
+        display:none
+    }
+    .right
+    {
+        margin-left:auto;
+        gap:12px
+    }
+    .hero
+    {
+        height:590px;
+        background-position:60% center
+    }
+    .hero-content
+    {
+        padding:75px 6% 0
+    }
+    .hero h1
+    {
+        letter-spacing:-2px
+    }
+    .synopsis
+    {
+        font-size:13px
+    }
+    .catalog
+    {
+        padding-left:4%;
+        padding-right:4%
+    }
+    .cards
+    {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:10px
+    }
+    .section-title h2
+    {
+        font-size:18px
+    }
+    .hero-bottom
+    {
+        display:none
+    }
+}
+
+/* Tema JK Flix: universo de desenhos */
+.movie-card{border:1px solid rgba(151,164,255,.18)}
+.movie-card:hover{box-shadow:0 12px 30px rgba(4,8,35,.75)}
+.btn.light{background:#ffca3a;color:#171a3b}
+.btn.translucent{background:rgba(65,77,133,.82)}
+
+/* Acabamento premium inspirado em plataformas de streaming */
+:root{--jk-accent:#ffca3a;--jk-bg:#090d20;--jk-panel:#151c3b;--jk-muted:#aeb7dc}
+body{background:var(--jk-bg);background-image:radial-gradient(ellipse at 85% 12%,rgba(89,75,180,.18),transparent 35%)}
+.topbar{height:76px;padding-inline:5%;background:linear-gradient(180deg,rgba(5,8,20,.98),rgba(5,8,20,.82));border-bottom:1px solid rgba(255,255,255,.07);box-shadow:0 8px 30px rgba(0,0,0,.18)}
+.brand{font-size:30px;letter-spacing:-1.8px;text-shadow:0 3px 18px rgba(255,202,58,.12)}
+.brand span{color:var(--jk-accent)}
+.topbar nav{gap:26px}
+.topbar nav a{font-size:13px;color:#c8cdea;transition:color .2s ease}
+.topbar nav a:hover,.topbar nav .active{color:var(--jk-accent)}
+.search{border-radius:7px;border-color:rgba(210,218,255,.48);background:rgba(255,255,255,.06)}
+.search:focus-within{border-color:var(--jk-accent);box-shadow:0 0 0 3px rgba(255,202,58,.12)}
+.hero{height:min(760px,88vh);min-height:620px;background-position:center 30%;margin-bottom:8px}
+.shade{background:linear-gradient(90deg,#090d20 0%,rgba(9,13,32,.9) 23%,rgba(9,13,32,.42) 58%,rgba(9,13,32,.05) 100%),linear-gradient(0deg,#090d20 0%,transparent 38%,rgba(0,0,0,.25) 100%)}
+.hero-content{padding-left:5.5%;max-width:700px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid rgba(255,202,58,.32);border-radius:999px;background:rgba(255,202,58,.09);letter-spacing:2px}
+.hero h1{font-size:clamp(52px,7.5vw,96px);line-height:.94;text-wrap:balance}
+.synopsis{font-size:16px;max-width:560px;line-height:1.7;color:#f2f3ff}
+.btn{border-radius:7px;padding:13px 22px;transition:transform .2s,filter .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.btn.light{background:var(--jk-accent);color:#171a3b}
+.btn.translucent{border:1px solid rgba(255,255,255,.18);background:rgba(26,33,69,.82);backdrop-filter:blur(10px)}
+.catalog{padding:26px 5% 24px;scroll-margin-top:88px}
+.section-title{gap:12px;margin-bottom:17px}
+.section-title h2{font-size:clamp(19px,2vw,24px);font-weight:800;letter-spacing:-.5px}
+.section-title span{font-size:12px;color:var(--jk-muted)}
+.cards{display:flex;gap:16px;overflow-x:auto;overflow-y:hidden;padding:5px 3px 18px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:rgba(255,202,58,.45) transparent}
+.cards::-webkit-scrollbar{height:6px}.cards::-webkit-scrollbar-track{background:transparent}.cards::-webkit-scrollbar-thumb{background:rgba(255,202,58,.38);border-radius:20px}
+.movie-card{flex:0 0 clamp(210px,22vw,285px);border:1px solid rgba(179,190,255,.12);border-radius:10px;background:linear-gradient(145deg,#1b2449,#111832);scroll-snap-align:start;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.movie-card a{display:block;color:inherit;text-decoration:none}
+.movie-card img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .35s ease,filter .35s ease}
+.movie-card:hover{transform:translateY(-5px) scale(1.025);border-color:rgba(255,202,58,.5);box-shadow:0 18px 34px rgba(0,0,0,.48)}
+.movie-card:hover img{filter:saturate(1.12)}
+.card-info{padding:12px 13px 14px}
+.card-info h3{font-size:14px;font-weight:800;margin:0 0 7px}
+.card-info p{font-size:11px;color:#b5bee2;margin:0}
+.empty{padding:18px 0}
+footer{margin-top:45px;padding:42px 5%;background:#060916;border-top:1px solid rgba(255,255,255,.08)}
+.profile-pop{border:1px solid rgba(255,255,255,.1);border-radius:9px;background:#151c3b}
+@media(max-width:850px){.hero{height:640px}.movie-card{flex-basis:235px}.cards{gap:13px}}
+@media(max-width:560px){.topbar{height:64px}.hero{height:590px;min-height:560px}.hero-content{padding-top:78px}.hero h1{font-size:clamp(43px,12vw,64px)}.synopsis{font-size:13px}.catalog{padding:20px 4%}.movie-card{flex-basis:74vw;max-width:290px}.section-title{display:block}.section-title span{display:block;margin-top:5px}.cards{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* JK Flix — tema premium em verde-petróleo e menta */
+:root{--jk-accent:#55e0bd;--jk-bg:#081b20;--jk-panel:#102a30;--jk-muted:#a9c5c5}
+html,body{background-color:var(--jk-bg)}
+body{background-image:radial-gradient(ellipse at 82% 8%,rgba(49,181,151,.18),transparent 34%),linear-gradient(180deg,#0b2228 0%,#07171c 62%,#061419 100%);color:#f2fbf8}
+.topbar{background:linear-gradient(180deg,rgba(5,22,27,.98),rgba(5,22,27,.84));border-bottom:1px solid rgba(85,224,189,.14)}
+.brand span,.topbar nav a:hover,.topbar nav .active{color:var(--jk-accent)}
+.search{border-color:rgba(169,220,209,.38);background:rgba(255,255,255,.045)}
+.search:focus-within{border-color:var(--jk-accent);box-shadow:0 0 0 3px rgba(85,224,189,.13)}
+.shade{background:linear-gradient(90deg,#081b20 0%,rgba(8,27,32,.91) 23%,rgba(8,27,32,.40) 58%,rgba(8,27,32,.04) 100%),linear-gradient(0deg,#081b20 0%,transparent 38%,rgba(0,0,0,.24) 100%)}
+.eyebrow{color:var(--jk-accent);border-color:rgba(85,224,189,.32);background:rgba(85,224,189,.09)}
+.btn.light{background:var(--jk-accent);color:#06211d}
+.btn.translucent{background:rgba(12,48,51,.84)}
+.cards{scrollbar-color:rgba(85,224,189,.45) transparent}
+.cards::-webkit-scrollbar-thumb{background:rgba(85,224,189,.4)}
+.movie-card{background:linear-gradient(145deg,#17383b,#10272c);border-color:rgba(135,219,199,.14)}
+.movie-card:hover{border-color:rgba(85,224,189,.62);box-shadow:0 18px 34px rgba(0,0,0,.48)}
+.card-info p,.section-title span{color:#a9c5c5}
+footer{background:#051419;border-top-color:rgba(85,224,189,.14)}
+.profile-pop{background:#102a30}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}

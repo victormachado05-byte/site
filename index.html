@@ -1,95 +1,180 @@
 <!DOCTYPE html>
-<html>
-<head>
-  <title>Lunar Shop</title>
-  <style>
-    /* Estilos CSS para o layout e aparência do site */
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-    }
-    header {
-      background-color: #00a000;
-      color: white;
-      padding: 20px;
-      text-align: center;
-    }
-    nav {
-      background-color: #333;
-      color: white;
-      display: flex;
-      justify-content: center;
-      padding: 10px;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      padding: 10px 20px;
-    }
-    nav a:hover {
-      background-color: #555;
-    }
-    .content {
-      padding: 20px;
-    }
-    .product {
-      border: 1px solid #ccc;
-      padding: 10px;
-      text-align: center;
-      margin-bottom: 20px;
-    }
-    .product img {
-      max-width: 100%;
-      height: auto;
-    }
-    footer {
-      background-color: #333;
-      color: white;
-      padding: 10px;
-      text-align: center;
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <h1>Lunar Shop</h1>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="JK Flix — os melhores desenhos e animações em um só lugar." name="description"/>
+  <title>
+   JK Flix — Desenhos
+  </title>
+  <link href="img/favicon.png" rel="icon"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+  <link href="css/estilo.css" rel="stylesheet"/>
+  <script defer="" src="js/script.js">
+  </script>
+ </head>
+ <body>
+  <header class="topbar">
+   <a class="brand" href="index.html">
+    JK
+    <span>
+     FLIX
+    </span>
+   </a>
+   <nav>
+    <a class="active" href="#inicio">
+     In&iacute;cio
+    </a>
+    <a href="#series">
+     S&eacute;ries
+    </a>
+    <a href="#filmes">
+     Filmes
+    </a>
+    <a href="#bombando">
+     Bombando
+    </a>
+    <a href="#lista">
+     Minha lista
+    </a>
+   </nav>
+   <div class="right">
+    <label class="search">
+     &telrec;
+     <input id="search" placeholder="Buscar desenhos"/>
+    </label>
+    <span class="bell">
+     ♧
+    </span>
+    <button class="profile" id="profileBtn">
+     <img alt="Perfil" src="img/avatar.png"/>
+     ⌄
+    </button>
+   </div>
   </header>
-  <nav>
-    <a href="#">Destaques</a>
-    <a href="#">Contas Gemadas</a>
-    <a href="#">Game Pass</a>
-    <a href="#">Frutas Permanentes</a>
-    <a href="#">Pets</a>
-    <a href="#">Contas com Brainrot</a>
-    <a href="#">Contas com Combinações</a>
-    <a href="#">Contas com Garama e Madundung</a>
-    <a href="#">Contas com Chicleteira Bicicleteira</a>
-    <a href="#">Contas com Graipuss Medussi</a>
-  </nav>
-  <div class="content">
-    <h2>Destaques</h2>
-    <div class="product">
-      <img src="caixa-misteriosa.jpg" alt="Caixa Misteriosa">
-      <h3>Caixa Misteriosa</h3>
-      <p>Pode vir Dragon ou Conta Aleatória</p>
-      <button>Comprar Agora</button>
+  <main id="inicio">
+   <section class="hero" style="--hero:url('img/fundos/bob-esponja.jpg')">
+    <div class="shade">
     </div>
-    <div class="product">
-      <img src="game-pass.jpg" alt="Game Pass">
-      <h3>Game Pass</h3>
-      <p>Entrega em 24 horas</p>
-      <button>Comprar Agora</button>
+    <div class="hero-content">
+     <p class="eyebrow">
+      J K F L I X &bull; DESTAQUE
+     </p>
+     <h1>
+      BOB ESPONJA
+     </h1>
+     <p class="meta">
+      <b class="match">
+       98% divertido
+      </b>
+      <span>
+       1999
+      </span>
+      <span class="age">
+       12
+      </span>
+      <span>
+       Aventura
+      </span>
+      <span class="tag">
+       Anima&ccedil;&atilde;o
+      </span>
+     </p>
+     <p class="synopsis">
+      O otimista Bob Esponja e seus amigos vivem aventuras divertidas e cheias de imagina&ccedil;&atilde;o na Fenda do Biqu&iacute;ni.
+     </p>
+     <div class="actions">
+      <a class="btn light" href="detalhe-moonfall.html">
+       ▶ Assistir
+      </a>
+      <a class="btn translucent" href="detalhe-moonfall.html">
+       ⓘ Mais informa&ccedil;&otilde;es
+      </a>
+     </div>
     </div>
-    <div class="product">
-      <img src="frutas-permanentes.jpg" alt="Frutas Permanentes">
-      <h3>Frutas Permanentes</h3>
-      <p>Entrega em 24 horas</p>
-      <button>Comprar Agora</button>
+    <div class="hero-bottom">
+     Entre no mundo da anima&ccedil;&atilde;o.
+     <strong>
+      Divers&atilde;o sem limites.
+     </strong>
     </div>
-  </div>
+   </section>
+   <section class="catalog" id="bombando">
+    <div class="section-title">
+     <h2>
+      Em destaque
+     </h2>
+     <span>
+      Os desenhos mais populares
+     </span>
+    </div>
+    <div class="cards" id="trending">
+    </div>
+   </section>
+   <section class="catalog" id="filmes">
+    <div class="section-title">
+     <h2>
+      Mais desenhos
+     </h2>
+     <span>
+      Uma sele&ccedil;&atilde;o especial de anima&ccedil;&otilde;es
+     </span>
+    </div>
+    <div class="cards" id="movies">
+    </div>
+   </section>
+   <section class="catalog" id="series">
+    <div class="section-title">
+     <h2>
+      Animes e cl&aacute;ssicos
+     </h2>
+     <span>
+      Outras anima&ccedil;&otilde;es para descobrir
+     </span>
+    </div>
+    <div class="cards" id="seriesCards">
+    </div>
+   </section>
+   <section class="catalog" id="lista">
+    <div class="section-title">
+     <h2>
+      Minha lista
+     </h2>
+     <span>
+      Seus t&iacute;tulos salvos
+     </span>
+    </div>
+    <div class="cards" id="myList">
+     <p class="empty">
+      Adicione t&iacute;tulos &agrave; sua lista usando o bot&atilde;o + nos detalhes.
+     </p>
+    </div>
+   </section>
+  </main>
   <footer>
-    <p>&copy; 2025 Lunar Shop. Todos os direitos reservados.</p>
+   <b class="brand">
+    JK
+    <span>
+     FLIX
+    </span>
+   </b>
+   <p>
+    Este &eacute; um projeto demonstrativo de cat&aacute;logo de entretenimento.
+   </p>
+   <small>
+    &copy; 2026 JK Flix
+   </small>
   </footer>
-</body>
+  <div class="profile-pop" id="profilePop">
+   <img alt="" src="img/avatar.png"/>
+   <b>
+    JK
+   </b>
+   <a href="#lista">
+    Minha lista
+   </a>
+  </div>
+ </body>
 </html>
